@@ -12,11 +12,11 @@ import (
 // release of its major version; the CI then runs the e2e suite on them.
 const (
 	// DefaultSwitchImage is the official Caddy image: the switch, and the server of files routes.
-	DefaultSwitchImage = "caddy:2.11.7@sha256:5e5286cb37d44086d651a5363f05f43a692ce4d649d88fb1bd844579f45fa9e8"
+	DefaultSwitchImage = "caddy:2.11.9@sha256:4851e54a46b206517c574821bb5cc67f170d2156041e9fbc4c9193b45e84a75b"
 	// DefaultRegistryImage is the CNCF distribution registry: the server-local registry.
-	DefaultRegistryImage = "registry:3.1.2@sha256:d4032d4cc323c1731c707931ecada07a53076eac38e3b61ae57533f170f2c6c3"
+	DefaultRegistryImage = "registry:3.1.3@sha256:29172d09b5bc18e830ee72cb587f969766f6305b479daacab52575e1bbc27469"
 	// DefaultResticImage is restic's official image, which backups run.
-	DefaultResticImage = "restic/restic:0.19.1@sha256:136600b6ff6843d61d355f7f71f460a166429f35de6fd11b568fece3c9a4d510"
+	DefaultResticImage = "restic/restic:0.20.0@sha256:93999df80d4ac6cb148e82d2ef1fe6a81996f17ff535e772723538211b31555a"
 )
 
 // sameRepository tells whether two image references name the same repository, whatever their
